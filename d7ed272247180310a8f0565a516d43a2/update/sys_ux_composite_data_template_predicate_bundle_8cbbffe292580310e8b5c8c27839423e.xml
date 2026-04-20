@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_template_predicate_bundle">
+    <sys_ux_composite_data_template_predicate_bundle action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <name>My Tasks - Task bundle</name>
+        <sys_class_name>sys_ux_composite_data_template_predicate_bundle</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:12:31</sys_created_on>
+        <sys_id>8cbbffe292580310e8b5c8c27839423e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>My Tasks - Task bundle</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>sys_ux_composite_data_template_predicate_bundle_8cbbffe292580310e8b5c8c27839423e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:12:31</sys_updated_on>
+    </sys_ux_composite_data_template_predicate_bundle>
+</record_update>

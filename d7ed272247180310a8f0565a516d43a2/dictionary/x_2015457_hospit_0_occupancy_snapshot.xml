@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6a37907a47d80310a8f0565a516d434c" label="Occupancy Snapshot" max_length="40" name="x_2015457_hospit_0_occupancy_snapshot" type="collection">
+        <element choice="1" label="Hospital Level" max_length="40" name="hospital_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Level 3" sequence="2" value="level_3"/>
+                <element inactive_on_update="false" label="Level 1" sequence="0" value="level_1"/>
+                <element inactive_on_update="false" label="Level 2" sequence="1" value="level_2"/>
+            </choice>
+        </element>
+        <element label="Total Beds" max_length="40" name="total_beds" type="integer"/>
+        <element choice="1" label="Status Band" max_length="40" name="status_band" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Normal" sequence="0" value="normal"/>
+                <element inactive_on_update="false" label="L1 Amber" sequence="1" value="l1_amber"/>
+                <element inactive_on_update="false" label="L2 Red" sequence="2" value="l2_red"/>
+            </choice>
+        </element>
+        <element label="Snapshot Time" max_length="40" name="snapshot_time" type="glide_date_time"/>
+        <element choice="1" display="true" label="Unit" max_length="40" name="unit" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Surgery" sequence="2" value="surgery"/>
+                <element inactive_on_update="false" label="Isolation" sequence="3" value="isolation"/>
+                <element inactive_on_update="false" label="ICU" sequence="0" value="icu"/>
+                <element inactive_on_update="false" label="ER" sequence="4" value="er"/>
+                <element inactive_on_update="false" label="Medicine" sequence="1" value="medicine"/>
+                <element inactive_on_update="false" label="Pedia" sequence="5" value="pedia"/>
+            </choice>
+        </element>
+        <element label="Occupied Beds" max_length="40" name="occupied_beds" type="integer"/>
+        <element label="Occupancy Percent" max_length="38" name="occupancy_percent" type="decimal"/>
+    </element>
+</database>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Ribbon Config ID</description>
+        <name>ribbonConfigId</name>
+        <page display_value="">3f1644f2d29803109301f3c4d4c8bc7b</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:58:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>bf1644f2f898031025094838e1aeaa6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>sys_ux_page_property_bf1644f2f898031025094838e1aeaa6c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:58:04</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_2015457_hospit_0.3f1644f2d29803109301f3c4d4c8bc7b.root.ribbonConfigId</unique_name>
+        <value>371644f2e59803104cbe804ac7cb7d6d</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</application>
+        <file_path/>
+        <instance_id>d884b0cb3b106a90986d048aa4e45a98</instance_id>
+        <instance_name>dev303173</instance_name>
+        <name>sys_ux_page_property_bf1644f2f898031025094838e1aeaa6c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Ribbon Config ID</description><name>ribbonConfigId</name><page display_value="">3f1644f2d29803109301f3c4d4c8bc7b</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-20 12:58:04</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>bf1644f2f898031025094838e1aeaa6c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ribbonConfigId</sys_name><sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package><sys_policy/><sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope><sys_update_name>sys_ux_page_property_bf1644f2f898031025094838e1aeaa6c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-20 12:58:04</sys_updated_on><type>string</type><unique_name>x_2015457_hospit_0.3f1644f2d29803109301f3c4d4c8bc7b.root.ribbonConfigId</unique_name><value>371644f2e59803104cbe804ac7cb7d6d</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>-1081999644</payload_hash>
+        <record_name>ribbonConfigId</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 15:35:00</sys_created_on>
+        <sys_id>9b0a60f2475c0310a8f0565a516d4396</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dab87da110000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 15:35:00</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>5b0a60f2b65c03109e4ecbfef553a796</update_guid>
+        <update_guid_history>5b0a60f2b65c03109e4ecbfef553a796:-1081999644</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 15:35:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>f77593c72b93495fa17840f129435979</sys_id>
+        <sys_metadata>bf1644f2f898031025094838e1aeaa6c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_scope_delete display_value="">09d718d98ee446d6b158e24c31069c04</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_bf1644f2f898031025094838e1aeaa6c</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_bf1644f2f898031025094838e1aeaa6c">9b0a60f2475c0310a8f0565a516d4396</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 15:35:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

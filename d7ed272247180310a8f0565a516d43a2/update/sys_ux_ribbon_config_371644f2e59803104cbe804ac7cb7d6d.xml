@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_ribbon_config">
+    <sys_ux_ribbon_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Hospital Bed Management System Ribbon Config</description>
+        <name>Hospital Bed Management System Ribbon Config</name>
+        <sys_class_name>sys_ux_ribbon_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:58:03</sys_created_on>
+        <sys_id>371644f2e59803104cbe804ac7cb7d6d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hospital Bed Management System Ribbon Config</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>sys_ux_ribbon_config_371644f2e59803104cbe804ac7cb7d6d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:58:03</sys_updated_on>
+    </sys_ux_ribbon_config>
+</record_update>

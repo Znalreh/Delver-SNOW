@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="m2m_app_config_theme">
+    <m2m_app_config_theme action="DELETE">
+        <applicability display_value="Public">4cbbffe28a580310dae63ddcc2c20561</applicability>
+        <order>0</order>
+        <sys_class_name>m2m_app_config_theme</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:12:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>00bbffe20f580310445b37ba58d79762</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>m2m_app_config_theme_00bbffe20f580310445b37ba58d79762</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:12:28</sys_updated_on>
+        <theme display_value="Light Theme">84bbffe2fb580310792e2d1ae0407762</theme>
+        <ux_app_configuration display_value="">f3abffe2ef580310e814715b02d1f22b</ux_app_configuration>
+    </m2m_app_config_theme>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</application>
+        <file_path/>
+        <instance_id>d884b0cb3b106a90986d048aa4e45a98</instance_id>
+        <instance_name>dev303173</instance_name>
+        <name>m2m_app_config_theme_00bbffe20f580310445b37ba58d79762</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="m2m_app_config_theme"><m2m_app_config_theme action="INSERT_OR_UPDATE"><applicability display_value="Public">4cbbffe28a580310dae63ddcc2c20561</applicability><order>0</order><sys_class_name>m2m_app_config_theme</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-20 12:12:28</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>00bbffe20f580310445b37ba58d79762</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package><sys_policy/><sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope><sys_update_name>m2m_app_config_theme_00bbffe20f580310445b37ba58d79762</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-20 12:12:28</sys_updated_on><theme display_value="Light Theme">84bbffe2fb580310792e2d1ae0407762</theme><ux_app_configuration display_value="">f3abffe2ef580310e814715b02d1f22b</ux_app_configuration></m2m_app_config_theme></record_update>]]></payload>
+        <payload_hash>-1333226568</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 15:35:12</sys_created_on>
+        <sys_id>8e1ae0f2475c0310a8f0565a516d43e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dab8808260000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 15:35:12</sys_updated_on>
+        <type>UX App Theme</type>
+        <update_guid>4e1ae0f2065c03108d5aea402fff59e3</update_guid>
+        <update_guid_history>4e1ae0f2065c03108d5aea402fff59e3:-1333226568</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">061ae0f2475c0310a8f0565a516d43e4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 15:35:12</sys_created_on>
+        <sys_db_object display_value="" name="m2m_app_config_theme">m2m_app_config_theme</sys_db_object>
+        <sys_id>b42cbfd50f8d4a489c8e2082805705b9</sys_id>
+        <sys_metadata>00bbffe20f580310445b37ba58d79762</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_scope_delete display_value="">09d718d98ee446d6b158e24c31069c04</sys_scope_delete>
+        <sys_update_name>m2m_app_config_theme_00bbffe20f580310445b37ba58d79762</sys_update_name>
+        <sys_update_version display_value="m2m_app_config_theme_00bbffe20f580310445b37ba58d79762">8e1ae0f2475c0310a8f0565a516d43e3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 15:35:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

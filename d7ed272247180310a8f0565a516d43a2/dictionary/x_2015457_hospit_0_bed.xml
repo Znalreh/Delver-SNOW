@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="033214b247d80310a8f0565a516d437a" label="Bed" max_length="40" name="x_2015457_hospit_0_bed" type="collection">
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cleaning" sequence="3" value="cleaning"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+                <element inactive_on_update="false" label="Maintenance" sequence="4" value="maintenance"/>
+                <element inactive_on_update="false" label="Occupied" sequence="1" value="occupied"/>
+                <element inactive_on_update="false" label="Reserved" sequence="2" value="reserved"/>
+            </choice>
+        </element>
+        <element choice="1" label="Bed Type" max_length="40" name="bed_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pediatric" sequence="3" value="pediatric"/>
+                <element inactive_on_update="false" label="ICU" sequence="0" value="icu"/>
+                <element inactive_on_update="false" label="Emergency" sequence="4" value="emergency"/>
+                <element inactive_on_update="false" label="General" sequence="1" value="general"/>
+                <element inactive_on_update="false" label="Isolation" sequence="2" value="isolation"/>
+            </choice>
+        </element>
+        <element display="true" label="Bed Code" max_length="50" name="bed_code" type="string"/>
+        <element label="Is Staffed" max_length="40" name="is_staffed" type="boolean"/>
+        <element choice="1" label="Unit" max_length="40" name="unit" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Isolation" sequence="3" value="isolation"/>
+                <element inactive_on_update="false" label="ICU" sequence="0" value="icu"/>
+                <element inactive_on_update="false" label="ER" sequence="4" value="er"/>
+                <element inactive_on_update="false" label="Medicine" sequence="1" value="medicine"/>
+                <element inactive_on_update="false" label="Pedia" sequence="5" value="pedia"/>
+                <element inactive_on_update="false" label="Surgery" sequence="2" value="surgery"/>
+            </choice>
+        </element>
+        <element choice="1" label="Hospital Level" max_length="40" name="hospital_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Level 1" sequence="0" value="level_1"/>
+                <element inactive_on_update="false" label="Level 2" sequence="1" value="level_2"/>
+                <element inactive_on_update="false" label="Level 3" sequence="2" value="level_3"/>
+            </choice>
+        </element>
+    </element>
+</database>
