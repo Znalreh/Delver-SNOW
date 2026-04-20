@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="DELETE">
+        <active>true</active>
+        <api_name>x_2015457_hospit_0.Audience for app hospital-bed-management-system</api_name>
+        <description/>
+        <name>Audience for app hospital-bed-management-system</name>
+        <role_names/>
+        <roles>53ed272247180310a8f0565a516d43b2,5fed272247180310a8f0565a516d43ab,d7ed272247180310a8f0565a516d43b5</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 11:44:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9865bf6a47180310a8f0565a516d4363</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app hospital-bed-management-system</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>sys_ux_applicability_9865bf6a47180310a8f0565a516d4363</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 11:44:53</sys_updated_on>
+    </sys_ux_applicability>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</application>
+        <file_path/>
+        <instance_id>d884b0cb3b106a90986d048aa4e45a98</instance_id>
+        <instance_name>dev303173</instance_name>
+        <name>sys_ux_applicability_9865bf6a47180310a8f0565a516d4363</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability"><sys_ux_applicability action="INSERT_OR_UPDATE"><active>true</active><api_name>x_2015457_hospit_0.Audience for app hospital-bed-management-system</api_name><description/><name>Audience for app hospital-bed-management-system</name><role_names/><roles>53ed272247180310a8f0565a516d43b2,5fed272247180310a8f0565a516d43ab,d7ed272247180310a8f0565a516d43b5</roles><sys_class_name>sys_ux_applicability</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-20 11:44:53</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9865bf6a47180310a8f0565a516d4363</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Audience for app hospital-bed-management-system</sys_name><sys_overrides/><sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package><sys_policy/><sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope><sys_update_name>sys_ux_applicability_9865bf6a47180310a8f0565a516d4363</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-20 11:44:53</sys_updated_on></sys_ux_applicability></record_update>]]></payload>
+        <payload_hash>-71297405</payload_hash>
+        <record_name>Audience for app hospital-bed-management-system</record_name>
+        <reverted_from/>
+        <source>dbed272247180310a8f0565a516d43a7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 11:44:53</sys_created_on>
+        <sys_id>dc65bf6a47180310a8f0565a516d4380</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19daab52d950000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 11:44:53</sys_updated_on>
+        <type>Audience</type>
+        <update_guid>9065bf6aa61803103c1b8820871a5980</update_guid>
+        <update_guid_history>9065bf6aa61803103c1b8820871a5980:-71297405</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:55:38</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_applicability">sys_ux_applicability</sys_db_object>
+        <sys_id>36e16114ed36452a87b90760a38fe591</sys_id>
+        <sys_metadata>9865bf6a47180310a8f0565a516d4363</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app hospital-bed-management-system</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_scope_delete display_value="">09d718d98ee446d6b158e24c31069c04</sys_scope_delete>
+        <sys_update_name>sys_ux_applicability_9865bf6a47180310a8f0565a516d4363</sys_update_name>
+        <sys_update_version display_value="sys_ux_applicability_9865bf6a47180310a8f0565a516d4363">dc65bf6a47180310a8f0565a516d4380</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:55:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

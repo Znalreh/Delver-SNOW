@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="unit" table="x_2015457_hospit_0_bed_sequence" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>unit</element>
+            <name>x_2015457_hospit_0_bed_sequence</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:33:59</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>unit</sys_name>
+            <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+            <sys_update_name>sys_choice_x_2015457_hospit_0_bed_sequence_unit</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:33:59</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>ICU</label>
+            <language>en</language>
+            <name>x_2015457_hospit_0_bed_sequence</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:33:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:33:59</sys_updated_on>
+            <value>icu</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Medicine</label>
+            <language>en</language>
+            <name>x_2015457_hospit_0_bed_sequence</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:33:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:33:59</sys_updated_on>
+            <value>medicine</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Surgery</label>
+            <language>en</language>
+            <name>x_2015457_hospit_0_bed_sequence</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:33:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:33:59</sys_updated_on>
+            <value>surgery</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Isolation</label>
+            <language>en</language>
+            <name>x_2015457_hospit_0_bed_sequence</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:33:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:33:59</sys_updated_on>
+            <value>isolation</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>ER</label>
+            <language>en</language>
+            <name>x_2015457_hospit_0_bed_sequence</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:33:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:33:59</sys_updated_on>
+            <value>er</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Pedia</label>
+            <language>en</language>
+            <name>x_2015457_hospit_0_bed_sequence</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:33:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:33:59</sys_updated_on>
+            <value>pedia</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

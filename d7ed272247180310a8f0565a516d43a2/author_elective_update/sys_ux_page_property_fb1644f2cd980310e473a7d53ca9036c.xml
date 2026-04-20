@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description/>
+        <name>globalSearchDataConfigId</name>
+        <page display_value="Hospital Bed Management System">3f1644f2d29803109301f3c4d4c8bc7b</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:58:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>fb1644f2cd980310e473a7d53ca9036c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>globalSearchDataConfigId</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>sys_ux_page_property_fb1644f2cd980310e473a7d53ca9036c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:58:08</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_2015457_hospit_0.3f1644f2d29803109301f3c4d4c8bc7b.root.global.globalSearchDataConfigId</unique_name>
+        <value>27557f6a7a18031067e9fdb38fea4c45</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=fb1644f2cd980310e473a7d53ca9036c"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</application>
+        <file_path/>
+        <instance_id>d884b0cb3b106a90986d048aa4e45a98</instance_id>
+        <instance_name>dev303173</instance_name>
+        <name>sys_ux_page_property_fb1644f2cd980310e473a7d53ca9036c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description/><name>globalSearchDataConfigId</name><page display_value="Hospital Bed Management System">3f1644f2d29803109301f3c4d4c8bc7b</page><required_translations>[]</required_translations><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-20 12:58:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>fb1644f2cd980310e473a7d53ca9036c</sys_id><sys_mod_count>1</sys_mod_count><sys_name>globalSearchDataConfigId</sys_name><sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package><sys_policy/><sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope><sys_update_name>sys_ux_page_property_fb1644f2cd980310e473a7d53ca9036c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-20 12:58:08</sys_updated_on><type>string</type><unique_name>x_2015457_hospit_0.3f1644f2d29803109301f3c4d4c8bc7b.root.global.globalSearchDataConfigId</unique_name><value>27557f6a7a18031067e9fdb38fea4c45</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=fb1644f2cd980310e473a7d53ca9036c"/></record_update>]]></payload>
+        <payload_hash>642907619</payload_hash>
+        <record_name>globalSearchDataConfigId</record_name>
+        <reverted_from/>
+        <source>dbed272247180310a8f0565a516d43a7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:58:08</sys_created_on>
+        <sys_id>9526c4f247980310a8f0565a516d4398</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19daaf83cc90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:58:08</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>5d26c4f2ea98031045c19eae13884097</update_guid>
+        <update_guid_history>5d26c4f2ea98031045c19eae13884097:642907619,9126c4f25498031043b0312ce27c5f96:-1816086524</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 15:35:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>0860a4e075894e9d8069a556683e65a1</sys_id>
+        <sys_metadata>fb1644f2cd980310e473a7d53ca9036c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>globalSearchDataConfigId</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_scope_delete display_value="">09d718d98ee446d6b158e24c31069c04</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_fb1644f2cd980310e473a7d53ca9036c</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_fb1644f2cd980310e473a7d53ca9036c">9526c4f247980310a8f0565a516d4398</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 15:35:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

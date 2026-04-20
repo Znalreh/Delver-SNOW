@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="862b94fe47d80310a8f0565a516d4321" label="Bed Sequence" max_length="40" name="x_2015457_hospit_0_bed_sequence" type="collection">
+        <element default="1" label="Last Number" max_length="255" name="last_number" type="integer"/>
+        <element choice="1" label="Unit" max_length="40" name="unit" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ICU" sequence="0" value="icu"/>
+                <element inactive_on_update="false" label="ER" sequence="4" value="er"/>
+                <element inactive_on_update="false" label="Medicine" sequence="1" value="medicine"/>
+                <element inactive_on_update="false" label="Pedia" sequence="5" value="pedia"/>
+                <element inactive_on_update="false" label="Surgery" sequence="2" value="surgery"/>
+                <element inactive_on_update="false" label="Isolation" sequence="3" value="isolation"/>
+            </choice>
+        </element>
+    </element>
+</database>

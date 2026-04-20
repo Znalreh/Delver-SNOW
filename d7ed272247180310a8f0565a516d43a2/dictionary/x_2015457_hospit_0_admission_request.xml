@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="69345c3647d80310a8f0565a516d438e" label="Admission Request" max_length="40" name="x_2015457_hospit_0_admission_request" type="collection">
+        <element choice="1" label="Requested Unit" max_length="40" name="requested_unit" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Isolation" sequence="3" value="isolation"/>
+                <element inactive_on_update="false" label="ICU" sequence="0" value="icu"/>
+                <element inactive_on_update="false" label="ER" sequence="4" value="er"/>
+                <element inactive_on_update="false" label="Medicine" sequence="1" value="medicine"/>
+                <element inactive_on_update="false" label="Pedia" sequence="5" value="pedia"/>
+                <element inactive_on_update="false" label="Surgery" sequence="2" value="surgery"/>
+            </choice>
+        </element>
+        <element choice="1" label="Source" max_length="40" name="source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ward" sequence="2" value="ward"/>
+                <element inactive_on_update="false" label="ER" sequence="3" value="er"/>
+                <element inactive_on_update="false" label="OPD" sequence="0" value="opd"/>
+                <element inactive_on_update="false" label="Transfer" sequence="1" value="transfer"/>
+            </choice>
+        </element>
+        <element label="Assigned Bed" max_length="32" name="assigned_bed" reference="x_2015457_hospit_0_bed" type="reference"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Admitted" sequence="2" value="admitted"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="cancelled"/>
+                <element inactive_on_update="false" label="Waiting" sequence="0" value="waiting"/>
+                <element inactive_on_update="false" label="Assigned" sequence="1" value="assigned"/>
+            </choice>
+        </element>
+        <element display="true" label="Request No" max_length="40" name="request_no" type="string"/>
+        <element label="Patient Id" max_length="40" name="patient_id" type="string"/>
+        <element choice="1" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="3" value="low"/>
+                <element inactive_on_update="false" label="Critical" sequence="0" value="critical"/>
+                <element inactive_on_update="false" label="High" sequence="1" value="high"/>
+                <element inactive_on_update="false" label="Normal" sequence="2" value="normal"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="255" name="notes" type="string"/>
+        <element label="Wait Start" max_length="40" name="wait_start" type="glide_date_time"/>
+        <index name="index">
+            <element name="assigned_bed"/>
+        </index>
+    </element>
+</database>

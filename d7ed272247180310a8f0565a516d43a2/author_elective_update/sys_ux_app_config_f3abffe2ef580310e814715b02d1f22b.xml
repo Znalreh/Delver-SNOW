@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config">
+    <sys_ux_app_config action="DELETE">
+        <active>true</active>
+        <custom_icon/>
+        <default_route_type/>
+        <description/>
+        <disable_auto_reflow>false</disable_auto_reflow>
+        <encode_query_string>false</encode_query_string>
+        <icon/>
+        <landing_path>landing</landing_path>
+        <name>Hospital Bed Management Portal App Config</name>
+        <prefetch_limits/>
+        <sys_class_name>sys_ux_app_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:12:29</sys_created_on>
+        <sys_id>f3abffe2ef580310e814715b02d1f22b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hospital Bed Management Portal App Config</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>sys_ux_app_config_f3abffe2ef580310e814715b02d1f22b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:12:29</sys_updated_on>
+    </sys_ux_app_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</application>
+        <file_path/>
+        <instance_id>d884b0cb3b106a90986d048aa4e45a98</instance_id>
+        <instance_name>dev303173</instance_name>
+        <name>sys_ux_app_config_f3abffe2ef580310e814715b02d1f22b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_config"><sys_ux_app_config action="INSERT_OR_UPDATE"><active>true</active><custom_icon/><default_route_type/><description/><disable_auto_reflow>false</disable_auto_reflow><encode_query_string>false</encode_query_string><icon/><landing_path>landing</landing_path><name>Hospital Bed Management Portal App Config</name><prefetch_limits/><sys_class_name>sys_ux_app_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-20 12:12:29</sys_created_on><sys_id>f3abffe2ef580310e814715b02d1f22b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Hospital Bed Management Portal App Config</sys_name><sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package><sys_policy/><sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope><sys_update_name>sys_ux_app_config_f3abffe2ef580310e814715b02d1f22b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-20 12:12:29</sys_updated_on></sys_ux_app_config></record_update>]]></payload>
+        <payload_hash>-259082036</payload_hash>
+        <record_name>Hospital Bed Management Portal App Config</record_name>
+        <reverted_from/>
+        <source/>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 15:35:11</sys_created_on>
+        <sys_id>311ae0f2475c0310a8f0565a516d439b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19dab88052c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 15:35:11</sys_updated_on>
+        <type>UX App Configuration</type>
+        <update_guid>fd1ae0f2e05c0310351cb818f2b3349a</update_guid>
+        <update_guid_history>fd1ae0f2e05c0310351cb818f2b3349a:-259082036</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 15:35:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_config">sys_ux_app_config</sys_db_object>
+        <sys_id>77d05a210ed044d8a11941097df89010</sys_id>
+        <sys_metadata>f3abffe2ef580310e814715b02d1f22b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hospital Bed Management Portal App Config</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_scope_delete display_value="">09d718d98ee446d6b158e24c31069c04</sys_scope_delete>
+        <sys_update_name>sys_ux_app_config_f3abffe2ef580310e814715b02d1f22b</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_config_f3abffe2ef580310e814715b02d1f22b">311ae0f2475c0310a8f0565a516d439b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 15:35:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE">
+        <dictionary/>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>false</marked_for_deletion>
+        <profile display_value="hospital-bed-management-system Search Profile">7b1644f22d9803102c5d6b5e66737d7b</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 12:58:07</sys_created_on>
+        <sys_id>0926c4f247980310a8f0565a516d4327</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.hospital-bed-management-system Search Profile</sys_name>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_0926c4f247980310a8f0565a516d4327</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 12:58:07</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+</record_update>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="actual_discharge" label="Actual Discharge" language="en" table="x_2015457_hospit_0_bed_assignment">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>actual_discharge</element>
+            <help/>
+            <hint/>
+            <label>Actual Discharge</label>
+            <language>en</language>
+            <name>x_2015457_hospit_0_bed_assignment</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-04-20 14:10:10</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Actual Discharge</sys_name>
+            <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+            <sys_update_name>sys_documentation_x_2015457_hospit_0_bed_assignment_actual_discharge_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-20 14:10:12</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

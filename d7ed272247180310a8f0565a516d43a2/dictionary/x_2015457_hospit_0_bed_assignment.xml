@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="45e5d0f647d80310a8f0565a516d43a4" label="Bed Assignment" max_length="40" name="x_2015457_hospit_0_bed_assignment" type="collection">
+        <element label="Actual Discharge" max_length="40" name="actual_discharge" type="glide_date_time"/>
+        <element display="true" label="Assignment No" max_length="40" name="assignment_no" type="string"/>
+        <element label="Admission Request" max_length="32" name="admission_request" reference="x_2015457_hospit_0_admission_request" type="reference"/>
+        <element label="Expected Discharge" max_length="40" name="expected_discharge" type="glide_date_time"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" sequence="2" value="cancelled"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Completed" sequence="1" value="completed"/>
+            </choice>
+        </element>
+        <element label="Bed" max_length="32" name="bed" reference="x_2015457_hospit_0_bed" type="reference"/>
+        <element label="Assigned At" max_length="40" name="assigned_at" type="glide_date_time"/>
+        <index name="index">
+            <element name="admission_request"/>
+        </index>
+        <index name="index2">
+            <element name="bed"/>
+        </index>
+    </element>
+</database>

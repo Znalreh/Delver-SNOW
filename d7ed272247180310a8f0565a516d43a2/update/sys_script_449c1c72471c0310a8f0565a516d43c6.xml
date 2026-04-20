@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_2015457_hospit_0_bed</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Auto Generate Bed Code</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    try {
+        if (current.operation() != 'insert') return;
+        if (!gs.nil(current.bed_code)) return;
+
+        // Use display value to avoid choice internal-value mismatch
+        var unitDisplay = current.getDisplayValue('unit') + '';
+        if (!unitDisplay) unitDisplay = 'Medicine';
+
+        var unitMap = {
+            'ICU': 'ICU',
+            'Medicine': 'MED',
+            'Surgery': 'SUR',
+            'Isolation': 'ISO',
+            'ER': 'ER',
+            'Pedia': 'PED'
+        };
+        var prefix = unitMap[unitDisplay] || 'GEN';
+
+        var seq = new GlideRecord('x_2015457_hospit_0_bed_sequence');
+        seq.addQuery('unit', unitDisplay); // match same display text as sequence choice
+        seq.query();
+
+        var num = 1;
+        if (seq.next()) {
+            num = parseInt(seq.getValue('last_number'), 10);
+            if (isNaN(num) || num < 1) num = 1;
+            else num = num + 1;
+
+            seq.setValue('last_number', num);
+            seq.update();
+        } else {
+            seq.initialize();
+            seq.setValue('unit', unitDisplay);
+            seq.setValue('last_number', 1);
+            seq.insert();
+            num = 1;
+        }
+
+        var padded = ('000' + num).slice(-3);
+        current.setValue('bed_code', 'BED-' + prefix + '-' + padded);
+
+        gs.info('[BedCodeBR] Generated bed_code=' + current.getValue('bed_code') + ' for unit=' + unitDisplay);
+    } catch (e) {
+        gs.error('[BedCodeBR] Error: ' + e.message);
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 14:38:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>449c1c72471c0310a8f0565a516d43c6</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Auto Generate Bed Code</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Hospital Bed Management System" source="x_2015457_hospit_0">d7ed272247180310a8f0565a516d43a2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Hospital Bed Management System">d7ed272247180310a8f0565a516d43a2</sys_scope>
+        <sys_update_name>sys_script_449c1c72471c0310a8f0565a516d43c6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 14:44:58</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=449c1c72471c0310a8f0565a516d43c6"/>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>449c1c72471c0310a8f0565a516d43c6</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-20 14:39:39</sys_created_on>
+        <sys_id>a06d98b2471c0310a8f0565a516d433d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-20 14:39:39</sys_updated_on>
+        <table>sys_script</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>
